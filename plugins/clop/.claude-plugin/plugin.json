@@ -3,5 +3,6 @@
   "description": "한국어 소개서와 제안서를 윤문하는 스킬",
   "author": {
     "name": "CLOP"
-  }
+  },
+  "license": "MIT"
 }

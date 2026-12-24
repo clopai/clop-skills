@@ -28,3 +28,7 @@ Claude Code에 한 줄씩 입력합니다.
 ## 결과가 마음에 들지 않을 때
 
 어색한 문장과 원하는 문장을 나란히 [examples.md](plugins/clop/skills/brochure/examples.md)에 한 줄 추가합니다. 다음 소개서부터 그 말투를 따릅니다. 용어는 [terms.md](plugins/clop/skills/brochure/terms.md)에서 고칩니다. 다른 회사에서 쓰실 때는 저장소를 복사(fork)해 두 파일을 그 회사의 문장과 용어로 바꾸면 됩니다.
+
+## 라이선스
+
+[MIT](LICENSE). 저작권 표시와 라이선스 문구만 남기면 누구나 쓰고 고치고 나눌 수 있습니다.

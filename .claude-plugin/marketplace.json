@@ -6,9 +6,12 @@
   "description": "CLOP이 공개하는 Claude Code 스킬",
   "plugins": [
     {
-      "name": "clop",
-      "source": "./plugins/clop",
+      "name": "brochure",
+      "source": "./plugins/brochure",
       "description": "한국어 소개서와 제안서를 윤문하는 스킬"
     }
-  ]
+  ],
+  "renames": {
+    "clop": "brochure"
+  }
 }

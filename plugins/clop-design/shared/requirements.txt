@@ -1,0 +1,7 @@
+python-pptx
+pymupdf
+pillow
+fonttools
+beautifulsoup4
+matplotlib
+brotli

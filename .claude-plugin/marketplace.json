@@ -9,6 +9,11 @@
       "name": "brochure",
       "source": "./plugins/brochure",
       "description": "한국어 소개서와 제안서를 윤문하는 스킬"
+    },
+    {
+      "name": "clop-design",
+      "source": "./plugins/clop-design",
+      "description": "CLOP과 애프터눈 디자인으로 발표 자료(PPTX)와 A4 보고서(PDF, DOCX)를 만드는 스킬"
     }
   ],
   "renames": {

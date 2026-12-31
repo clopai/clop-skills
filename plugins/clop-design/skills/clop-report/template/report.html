@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>녹내장 점안제 리서치 결과 보고서 (견본)</title>
+<!-- 쪽 머리 오른쪽 글과 쪽 꼬리 왼쪽 글. 새 보고서는 이 두 줄과 <title>만 바꾼다 -->
+<meta name="doc-title" content="애프터눈 리서치 결과 보고서">
+<meta name="doc-tag" content="대외비, 의뢰사 내부 검토용">
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+<!-- 견본. 내용과 숫자는 모두 지어낸 예시이며 실제 자료가 아니다.
+     쪽 종류: .cover · (.page) 본문 · .opener(남색) / .opener.grad(문서당 1회) / .opener.paper(부록) · .closing
+     .bare 쪽에는 머리·꼬리를 넣지 않는다. data-part는 장 표지, data-section은 그 쪽만의 머리 글. -->
+
+<!-- 01 표지 -->
+<section class="page cover bare">
+  <div class="cv-top">
+    <img class="lockup" src="assets/lockup-afternoon-by-clop-ko-color.svg" alt="애프터눈 by CLOP">
+    <p class="cv-type">Clinical Research Report<br>2025. 03</p>
+  </div>
+  <div class="cv-main">
+    <p class="cv-k">[의뢰사] 의뢰 애프터눈 리서치 결과 보고서</p>
+    <h1 class="cv-t">녹내장 점안제 처방 지속과 <em>안압 경과</em></h1>
+    <p class="cv-sub">가상의 의원 15곳에서 2023-01~2024-06에 모은 처방 기록에서 처방 지속과 약제 변경을 정리함. 이 견본의 내용과 숫자는 모두 예시임.</p>
+  </div>
+  <div class="panel">
+    <div class="nums">
+      <div><b>15<i>곳</i></b><span>의원</span></div>
+      <div><b>214<i>명</i></b><span>환자</span></div>
+      <div><b>240<i>안</i></b><span>눈</span></div>
+      <div><b>1,020<i>회</i></b><span>처방</span></div>
+    </div>
+    <dl class="cv-meta">
+      <div><dt>의뢰 Client</dt><dd>[의뢰사]<small>[제품명] 처방 지속 조사</small></dd></div>
+      <div><dt>수행 Prepared by</dt><dd>주식회사 클롭<small>애프터눈 리서치</small></dd></div>
+      <div><dt>발행 Date</dt><dd>2025-03-10<small>v1.0</small></dd></div>
+    </dl>
+    <p class="cv-note"><b>대외비.</b> 의뢰사 내부 검토용. 환자 단위 자료와 참여 의원 이름은 싣지 않고, 5안 미만 칸은 &lt;5로 적음.</p>
+  </div>
+</section>
+
+<!-- 02 목차 -->
+<section class="page" data-section="목차">
+  <header class="head">
+    <p class="kicker">Contents</p>
+    <h1>목차</h1>
+  </header>
+  <div class="grid">
+    <div class="c8">
+      <ol class="toc">
+        <li><span class="tn">00</span><div><p class="tt">요약</p>
+          <a href="#s-summary">핵심 결론<span class="pg"></span></a>
+          <a href="#s-numbers">숫자로 본 결과<span class="pg"></span></a></div></li>
+        <li><span class="tn">01</span><div><p class="tt">결과</p>
+          <a href="#s-end">관찰 끝 상태<span class="pg"></span></a>
+          <a href="#s-km">1년 계열 유지<span class="pg"></span></a>
+          <a href="#s-move">변경의 시기와 목적지<span class="pg"></span></a></div></li>
+        <li><span class="tn">02</span><div><p class="tt">시사점</p>
+          <a href="#s-price">복약 알림<span class="pg"></span></a></div></li>
+        <li><span class="tn">A</span><div><p class="tt">부록</p>
+          <a href="#s-defs">정의와 참고문헌<span class="pg"></span></a></div></li>
+      </ol>
+    </div>
+    <div class="c4">
+      <div class="aside">
+        <p class="label">도표 색 읽기</p>
+        <p><span class="key" style="--c:#009669"><i></i>의뢰 제품</span></p>
+        <p><span class="key" style="--c:#0E2A3F"><i></i>같은 계열 다른 제품</span></p>
+        <p><span class="key" style="--c:#3F5A68"><i></i>다른 계열 약제</span></p>
+        <p><span class="key" style="--c:#9DB1BF"><i></i>기타</span></p>
+        <p><span class="key" style="--c:#E6EEF3; --e:#9DB1BF"><i></i>추적 중단</span></p>
+      </div>
+      <div class="aside">
+        <p class="label">숫자 읽기</p>
+        <p>'안'은 눈의 수. 비율은 '90안, 45.0%'처럼 눈 수를 먼저 쓰고, 분모는 표와 그림 제목 옆에 적음.</p>
+        <p>5안 미만의 양수는 &lt;5, 확인된 0은 0으로 적음.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 요약 1: 핵심 결론 -->
+<section class="page" data-section="<b>00</b>요약" id="s-summary">
+  <header class="head">
+    <p class="kicker"><b>00</b>요약</p>
+    <h1>핵심 결론</h1>
+    <p class="lede">대부분이 같은 계열을 계속 처방받았고, 안압은 안정적으로 유지됨.</p>
+  </header>
+  <ol class="findings">
+    <li><div><h3>같은 계열 처방의 지속</h3><p>첫 처방 뒤 1년 동안 다른 계열로 바꾸지 않은 눈은 81.0%. 첫 변경의 62.5%는 같은 계열의 다른 제품.</p></div></li>
+    <li><div><h3>6개월 안압 유지</h3><p>목표 안압을 지킨 눈은 94.0%. 같은 계열을 유지한 눈의 안압 변화는 평균 -2.0mmHg.</p></div></li>
+    <li><div><h3>복약 알림을 받지 않은 눈의 변경</h3><p>알림을 받지 않은 눈에서 약제 변경이 더 많음. 첫 변경 80안 가운데 48안이 알림을 받지 않은 눈.</p></div></li>
+    <li><div><h3>알림 뒤 점안 횟수</h3><p>알림을 받은 눈의 점안 이행률은 88%. 빠뜨린 날은 한 달 평균 3일.</p></div></li>
+  </ol>
+  <p class="src">이 견본의 내용과 숫자는 모두 예시임.</p>
+</section>
+
+<!-- 04 요약 2: 핵심 숫자 -->
+<section class="page" data-section="<b>00</b>요약" id="s-numbers">
+  <header class="head">
+    <p class="kicker"><b>00</b>요약</p>
+    <h1>숫자로 본 결과</h1>
+    <p class="lede">계열 유지, 안압, 처방 간격, 점안 이행률을 한 쪽에 정리함.</p>
+  </header>
+  <div class="nums xl">
+    <div class="hero"><b>81.0<i>%</i></b><span>1년 같은 계열 유지</span><small>Kaplan-Meier 추정, 240안</small></div>
+    <div><b>94.0<i>%</i></b><span>6개월 안압 유지</span><small>목표 안압 이하, 146안</small></div>
+  </div>
+  <div class="nums">
+    <div><b>64<i>일</i></b><span>처방 간격 중앙값</span><small>903간격, 251안</small></div>
+    <div><b>5.1<i>회</i></b><span>첫해 평균 처방</span><small>86안</small></div>
+    <div><b>58<i>%</i></b><span>알림 받은 처방 비율</span><small>970회</small></div>
+    <div class="hero"><b>88<i>%</i></b><span>알림 뒤 점안 이행률</span><small>예시</small></div>
+  </div>
+  <div class="grid">
+    <div class="c7">
+      <p class="label">자료 개요</p>
+      <dl class="facts">
+        <dt>자료</dt><dd>가상의 의원 15곳의 처방 기록</dd>
+        <dt>기간</dt><dd>2023-01~2024-06</dd>
+        <dt>대상</dt><dd>의뢰 제품을 한 번 이상 처방받은 214명 240안</dd>
+        <dt>분석</dt><dd>기술 통계, Kaplan-Meier, 구간별 발생률. 단일군 관찰</dd>
+      </dl>
+    </div>
+    <div class="c5">
+      <div class="aside">
+        <p class="label">해석 주의</p>
+        <p>두 번 이상 처방받은 사례를 모은 표본. 숫자는 이 표본의 관찰값.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 장 표지: 남색(기본) -->
+<section class="page opener bare" id="part-1" data-part="01" data-part-name="결과">
+  <p class="op-k">PART 01</p>
+  <p class="op-num">01</p>
+  <h1 class="op-t">결과</h1>
+  <p class="op-lede">처방 지속과 변경의 시기, 목적지를 눈 단위로 정리함.</p>
+  <ol class="op-toc">
+    <li><a href="#s-end">관찰 끝 상태<span class="pg"></span></a></li>
+    <li><a href="#s-km">1년 계열 유지<span class="pg"></span></a></li>
+    <li><a href="#s-move">변경의 시기와 목적지<span class="pg"></span></a></li>
+  </ol>
+</section>
+
+<!-- 06 본문: 큰 숫자 + 표 + 9단 그림과 옆단 -->
+<section class="page" id="s-end">
+  <header class="head">
+    <p class="kicker"><b>01.1</b>치료의 중심</p>
+    <h1>관찰 끝 상태</h1>
+    <p class="lede">관찰이 끝날 때 눈의 69.6%가 같은 계열을 유지함.</p>
+  </header>
+  <div class="nums">
+    <div class="hero"><b>167<i>안</i></b><span>같은 계열</span><small>240안 중 69.6%</small></div>
+    <div><b>83.1<i>%</i></b><span>추적 중단 제외</span><small>200안 기준</small></div>
+    <div><b>27<i>안</i></b><span>다른 계열 약제</span><small>240안 중 11.2%</small></div>
+  </div>
+  <figure class="tbl" id="t-end">
+    <figcaption class="cap"><span class="n"></span>관찰 끝 약제 범주<small>분모 240안</small></figcaption>
+    <table>
+      <thead><tr><th>범주</th><th>해당 제품</th><th class="r">눈(안)</th><th class="r">%</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>의뢰 제품</td><td>의뢰사 제품</td><td class="r">118</td><td class="r p">49.2</td></tr>
+        <tr><td>같은 계열 다른 제품</td><td>제품 A, 제품 B</td><td class="r">49</td><td class="r p">20.4</td></tr>
+        <tr><td>다른 계열 약제</td><td>제품 C, 제품 D</td><td class="r">27</td><td class="r p">11.2</td></tr>
+        <tr><td>기타</td><td>복합제와 그 밖</td><td class="r lt5">&lt;5</td><td class="r p">2% 이하</td></tr>
+        <tr><td>추적 중단</td><td>마지막 처방 뒤 180일 이상 기록 없음</td><td class="r">42</td><td class="r p">17.5</td></tr>
+        <tr class="total"><td>합계</td><td></td><td class="r">240</td><td class="r p">100</td></tr>
+      </tbody>
+    </table>
+    <p class="src">자료: 애프터눈 리서치, 가상의 의원 15곳, 2023-01~2024-06. 예시 수치.</p>
+  </figure>
+  <div class="grid">
+    <figure class="fig c9" id="f-end">
+      <figcaption class="cap"><span class="n"></span>관찰 끝 상태<small>눈 수, 240안 중 %</small></figcaption>
+      <img src="figs/chart_hbar.svg" alt="관찰 끝 약제 범주별 눈 수 가로 막대">
+    </figure>
+    <div class="c3 aside">
+      <p class="label">읽는 법</p>
+      <p>막대 길이는 눈 수. 점선 상자는 5안 미만인 칸.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 07 도표 전용 쪽 -->
+<section class="page" id="s-km">
+  <header class="head">
+    <p class="kicker"><b>01.2</b>계열 유지</p>
+    <h1>1년 계열 유지</h1>
+    <p class="lede">첫 처방 뒤 1년 동안 눈의 81.0%가 같은 계열을 유지함.</p>
+  </header>
+  <figure class="fig" id="f-km">
+    <figcaption class="cap"><span class="n"></span>변경하지 않은 눈의 비율<small>Kaplan-Meier 추정, 음영은 95% 신뢰구간, 240안</small></figcaption>
+    <img src="figs/chart_km.svg" alt="같은 계열 유지와 의뢰 제품 유지 두 곡선">
+    <p class="src">남색은 다른 계열 첫 처방까지, 초록은 다른 제품 첫 처방까지의 시간. 두 곡선 사이는 다른 제품으로 바꾼 뒤 같은 계열에 머문 눈. 자료: 가상의 처방 기록. 예시 수치.</p>
+  </figure>
+  <div class="grid push">
+    <div class="c4 aside"><p class="label">정의</p><p>사건은 다른 계열 약제의 첫 처방. 관찰 끝까지 사건이 없으면 마지막 기록일에 중도 절단.</p></div>
+    <div class="c4 aside"><p class="label">해석 주의</p><p>변경에는 의학적 판단과 환자의 선호가 모두 들어 있음.</p></div>
+    <div class="c4 aside"><p class="label">연결</p><p>변경의 시기는 <a class="ref" href="#f-time"></a>, 목적지는 <a class="ref" href="#f-flow"></a> 참고.</p></div>
+  </div>
+</section>
+
+<!-- 08 본문: 전폭 도표 띠 + 누적 막대 -->
+<section class="page" id="s-move">
+  <header class="head">
+    <p class="kicker"><b>01.3</b>약제 변경</p>
+    <h1>변경의 시기</h1>
+    <p class="lede">알림을 받지 않은 눈의 변경은 2023년 여름에 집중됨.</p>
+  </header>
+  <figure class="fig band" id="f-time">
+    <figcaption class="cap"><span class="n"></span>복약 알림 일정과 첫 변경<small>구간별 첫 변경 눈 수</small></figcaption>
+    <img src="figs/chart_timeline.svg" alt="복약 알림 일정과 구간별 첫 변경 수">
+    <p class="src">음영은 알림을 쉰 달. 월별 수는 구간으로 묶음. 예시 수치.</p>
+  </figure>
+  <figure class="fig" id="f-segment">
+    <figcaption class="cap"><span class="n"></span>진단과 첫 처방의 알림 여부<small>눈 240안, 처방 1,020회</small></figcaption>
+    <img src="figs/chart_stack100.svg" alt="진단과 알림 여부별 100% 누적 막대 두 줄">
+    <p class="src">알림 여부는 가상의 값. 5안 미만 칸은 '그 밖'에 합침. 예시 수치.</p>
+  </figure>
+  <p class="measure">초록은 알림 받지 않음, 남색은 알림 받음. 진단은 같은 색 안의 명도로 구분.</p>
+</section>
+
+<!-- 09 본문: 흐름도 + 표 -->
+<section class="page" data-section="<b>01</b>결과">
+  <header class="head">
+    <p class="kicker"><b>01.3</b>약제 변경</p>
+    <h1>변경의 목적지</h1>
+    <p class="lede">첫 변경 80안 가운데 50안이 같은 계열의 다른 제품으로 바뀜.</p>
+  </header>
+  <figure class="fig" id="f-flow">
+    <figcaption class="cap"><span class="n"></span>첫 변경 직전 알림 여부와 목적지<small>띠의 폭은 눈 수</small></figcaption>
+    <img src="figs/chart_sankey.svg" alt="변경 직전 알림 여부에서 목적지로 가는 흐름도">
+    <p class="src">띠 위 비율은 변경 직전 알림 여부가 같은 눈 안의 비율. 예시 수치.</p>
+  </figure>
+  <figure class="tbl" id="t-flow">
+    <figcaption class="cap"><span class="n"></span>첫 변경 범주별 눈 수<small>분모 첫 변경 80안</small></figcaption>
+    <table>
+      <thead>
+        <tr><th rowspan="2">첫 변경 범주</th><th class="grp" colspan="2">직전 알림 여부</th><th class="grp" colspan="2">전체</th></tr>
+        <tr><th class="r">받지 않음</th><th class="r">받음</th><th class="r">눈(안)</th><th class="r">%</th></tr>
+      </thead>
+      <tbody>
+        <tr class="hl"><td>같은 계열 다른 제품</td><td class="r">38</td><td class="r">12</td><td class="r">50</td><td class="r p">62.5</td></tr>
+        <tr><td>다른 계열 약제</td><td class="r">5</td><td class="r">14</td><td class="r">19</td><td class="r p">23.8</td></tr>
+        <tr><td>기타</td><td class="r">5</td><td class="r">6</td><td class="r">11</td><td class="r p">13.8</td></tr>
+        <tr class="total"><td>합계</td><td class="r">48</td><td class="r">32</td><td class="r">80</td><td class="r p">100</td></tr>
+      </tbody>
+    </table>
+  </figure>
+</section>
+
+<!-- 10 장 표지: 그라데이션(문서당 1회) -->
+<section class="page opener grad bare" id="part-2" data-part="02" data-part-name="시사점">
+  <p class="op-k">PART 02</p>
+  <p class="op-num">02</p>
+  <h1 class="op-t">시사점</h1>
+  <p class="op-lede">복약 알림과 변경 시기를 나란히 놓고 정리함.</p>
+  <ol class="op-toc">
+    <li><a href="#s-price">복약 알림<span class="pg"></span></a></li>
+  </ol>
+</section>
+
+<!-- 11 본문: 이중 패널 + 점과 신뢰구간 -->
+<section class="page" id="s-price">
+  <header class="head">
+    <p class="kicker"><b>02.1</b>복약 알림</p>
+    <h1>알림과 약제 변경</h1>
+    <p class="lede">알림을 받은 비율이 오른 뒤 변경이 줄어듦.</p>
+  </header>
+  <figure class="fig" id="f-price">
+    <figcaption class="cap"><span class="n"></span>알림 비율과 변경 발생률<small>위: 월별 알림 비율, 아래: 두 구간의 발생률</small></figcaption>
+    <img src="figs/chart_dual.svg" alt="월별 알림 비율 계단선과 두 구간 발생률 막대">
+    <p class="src">점선은 목표값. 발생률은 100안-월당 첫 변경 수. 예시 수치.</p>
+  </figure>
+  <div class="grid">
+    <figure class="fig c9" id="f-eq">
+      <figcaption class="cap"><span class="n"></span>비교 시험의 안압 차이<small>점은 추정값, 선은 95% 신뢰구간</small></figcaption>
+      <img src="figs/chart_dot_ci.svg" alt="세 제품의 안압 차이 점과 신뢰구간">
+    </figure>
+    <div class="c3 aside"><p class="label">읽는 법</p><p>점선은 동등성 한계 ±1.5mmHg. 선이 두 점선 안에 있으면 동등.</p></div>
+  </div>
+</section>
+
+<!-- 12 장 표지: 흰 바탕(부록) -->
+<section class="page opener paper bare" id="part-a" data-part="A" data-part-name="부록">
+  <p class="op-k">APPENDIX</p>
+  <p class="op-num">A</p>
+  <h1 class="op-t">부록</h1>
+  <p class="op-lede">지표 정의와 참고문헌을 정리함.</p>
+  <ol class="op-toc">
+    <li><a href="#s-defs">정의와 참고문헌<span class="pg"></span></a></li>
+  </ol>
+</section>
+
+<!-- 13 부록 -->
+<section class="page" id="s-defs">
+  <header class="head">
+    <p class="kicker"><b>A.1</b>부록</p>
+    <h1>정의와 참고문헌</h1>
+  </header>
+  <figure class="fig" id="f-band">
+    <figcaption class="cap"><span class="n"></span>진단별 처방 구간과 진료 시간<small>왼쪽은 도식, 오른쪽은 첫해 4회 기준</small></figcaption>
+    <img src="figs/chart_segments_range.svg" alt="진단별 처방 구간 띠와 진료 시간 막대">
+  </figure>
+  <p class="label">지표 정의</p>
+  <dl class="facts gap">
+    <dt>눈(안)</dt><dd>분석 단위. 양안 처방 환자는 두 눈을 따로 계산</dd>
+    <dt>계열 유지</dt><dd>첫 처방 뒤 다른 계열 약제의 첫 처방가 없는 상태</dd>
+    <dt>추적 중단</dt><dd>마지막 처방 뒤 180일 이상 기록이 없는 눈</dd>
+    <dt>&lt;5</dt><dd>5안 미만의 양수</dd>
+  </dl>
+  <p class="label">참고문헌</p>
+  <ol class="refs">
+    <li>Author A, Author B. Title of a phase 3 trial of an eye drop. Ophthalmology. 2025;132:100-10.</li>
+    <li>Author C, et al. Title of a comparative trial of two eye drops. JAMA Ophthalmol. 2024;142:200-8.</li>
+    <li>Author D, et al. Title of a registry study on switching patterns. J Glaucoma. 2024;33:300-9.</li>
+    <li>Author E, et al. Title of a study on refill intervals. Br J Ophthalmol. 2025;109:400-6.</li>
+    <li>Author G, et al. Title of a study on reminder messages. J Glaucoma. 2024;33:50-6.</li>
+    <li>Author F, et al. Title of an intraocular pressure outcome study. Eye. 2025;39:500-7.</li>
+  </ol>
+</section>
+
+<!-- 14 맺음 -->
+<section class="page closing bare">
+  <header class="head">
+    <p class="kicker">Closing</p>
+    <h1>맺음</h1>
+    <p class="lede">대부분이 같은 계열을 계속 처방받음. 다음 조사에서는 알림 문구를 비교하고 변경 사유를 직접 기록할 예정임.</p>
+  </header>
+  <div class="grid">
+    <div class="c7"><p>의뢰사 내부 검토를 위한 보고서임. 숫자를 외부에 쓸 때는 분모, 기간, 자료원을 밝혀야 함. 결과 해석과 다음 조사 설계는 수행 기관과 협의함.</p></div>
+    <div class="c5 aside"><p class="label">문의</p><p>애프터눈 리서치<br>afternoon@clop.ai</p></div>
+  </div>
+  <div class="panel">
+    <div class="cl-sign">
+      <img src="assets/clop-horizontal-white.svg" alt="CLOP">
+      <p>AfterNOON은 CLOP Inc.의 서비스입니다.</p>
+    </div>
+    <dl class="cl-col">
+      <div><dt>발행</dt><dd>주식회사 클롭<br>CLOP Inc.</dd></div>
+      <div><dt>자료</dt><dd>애프터눈 리서치<br>처방 기록(예시)</dd></div>
+      <div><dt>판</dt><dd>v1.0<br>2025-03-10</dd></div>
+      <div><dt>고지</dt><dd>대외비. 무단 복제와 배포 금지</dd></div>
+    </dl>
+  </div>
+</section>
+
+<script>
+/* 쪽 머리·꼬리, 쪽 번호, 그림·표 번호, 교차 참조, 목차 쪽수를 채우고, 넘침을 재서 body[data-qa]에 남긴다(build.py가 읽는다). */
+(() => {
+  const D = document, pages = [...D.querySelectorAll('.page')];
+  const meta = n => (D.querySelector(`meta[name="${n}"]`) || {}).content || '';
+  const title = meta('doc-title') || D.title, tag = meta('doc-tag');
+  let part = '';
+  pages.forEach((pg, i) => {
+    pg.dataset.pg = i + 1;
+    if (pg.dataset.part) part = `<b>${pg.dataset.part}</b>${pg.dataset.partName || ''}`;
+    if (pg.classList.contains('bare')) return;
+    pg.insertAdjacentHTML('afterbegin', `<div class="rh"><span>${pg.dataset.section || part}</span><span>${title}</span></div>`);
+    pg.insertAdjacentHTML('beforeend', `<div class="folio"><span>${tag}</span><b>${i + 1}</b></div>`);
+  });
+  const number = (sel, word) => D.querySelectorAll(sel).forEach((f, i) => {
+    f.dataset.n = `${word} ${i + 1}`;
+    const s = f.querySelector('.n'); if (s) s.textContent = f.dataset.n;
+  });
+  number('figure.fig', '그림'); number('figure.tbl', '표');
+  const target = a => D.querySelector(a.getAttribute('href'));
+  D.querySelectorAll('a.ref').forEach(a => { const t = target(a); a.textContent = t ? t.dataset.n : '??'; });
+  D.querySelectorAll('a[href^="#"] .pg').forEach(s => { const t = target(s.closest('a')); s.textContent = t ? t.closest('.page').dataset.pg : '??'; });
+  const mm = 96 / 25.4;
+  const loaded = [...D.images].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; }));
+  Promise.all([D.fonts.ready, ...loaded]).then(() => {
+    const qa = pages.map((pg, i) => {
+      const limit = pg.getBoundingClientRect().bottom - parseFloat(getComputedStyle(pg).paddingBottom) + 0.5;
+      let over = Math.max(0, pg.scrollHeight - pg.clientHeight);
+      for (const k of pg.children) {
+        if (['absolute', 'fixed'].includes(getComputedStyle(k).position) || k.classList.contains('panel')) continue;
+        over = Math.max(over, k.getBoundingClientRect().bottom - limit);
+      }
+      over = Math.round(over / mm * 10) / 10;
+      if (over > 0) pg.dataset.over = over;
+      return {pg: i + 1, over_mm: over};
+    });
+    const broken = [...D.images].filter(im => !im.naturalWidth).map(im => im.getAttribute('src'));
+    const refs = [...D.querySelectorAll('a.ref, a .pg')].filter(e => e.textContent === '??').length;
+    D.body.dataset.qa = JSON.stringify({pages: qa, broken, refs});
+  });
+})();
+</script>
+</body>
+</html>
